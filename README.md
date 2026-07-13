@@ -52,6 +52,10 @@ http://localhost:3000
 - Used ChatGPT to review comments and improve code documentation.
 - All code was reviewed, tested, and modified before submission.
 
+## What I Learned
+
+Through this project I learned how to build a web application using Next.js, React, TypeScript, and Tailwind CSS. I gained experience managing application state, storing data with localStorage, and creating reusable components. This project also improved my debugging, problem-solving, and GitHub workflow skills.
+
 ## Technologies Used
 
 - Next.js
